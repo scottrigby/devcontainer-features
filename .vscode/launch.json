@@ -1,0 +1,49 @@
+{
+    "configurations": [
+        {
+            "name": "Test All Features",
+            "type": "node",
+            "program": "${env:NPM_PREFIX}/bin/npx",
+            "args": [
+                "-y",
+                "@devcontainers/cli",
+                "features",
+                "test",
+                "-p",
+                "."
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "autoAttachChildProcesses": false,
+            "request": "launch"
+        },
+        {
+            "name": "Test Feature (input)",
+            "type": "node",
+            "program": "${env:NPM_PREFIX}/bin/npx",
+            "args": [
+                "-y",
+                "@devcontainers/cli",
+                "features",
+                "test",
+                "-p",
+                ".",
+                "-f",
+                "${input:selectedFeature}"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "autoAttachChildProcesses": false,
+            "request": "launch"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "selectedFeature",
+            "type": "pickString",
+            "description": "Feature to test",
+            "options": ["kots", "replicated", "troubleshoot"],
+            "default": "kots"
+        }
+    ]
+}
