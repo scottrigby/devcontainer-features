@@ -1,0 +1,10 @@
+{
+  "specific_version": {
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "features": {
+      "kots": {
+        "version": "v1.115.0"
+      }
+    }
+  }
+}

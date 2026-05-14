@@ -1,0 +1,37 @@
+{
+    "name": "Replicated Troubleshoot",
+    "id": "troubleshoot",
+    "version": "1.0.0",
+    "description": "Installs the Replicated Troubleshoot plugins (preflight and support-bundle)",
+    "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/troubleshoot",
+    "options": {
+        "version": {
+            "type": "string",
+            "proposals": [
+                "latest"
+            ],
+            "default": "latest",
+            "description": "Select or enter a Troubleshoot version to install. Use 'latest' for the most recent release, or specify a version like 'v0.128.0'."
+        },
+        "installPreflight": {
+            "type": "boolean",
+            "default": true,
+            "description": "Install the preflight plugin (available as `preflight` and `kubectl preflight`)"
+        },
+        "installSupportBundle": {
+            "type": "boolean",
+            "default": true,
+            "description": "Install the support-bundle plugin (available as `support-bundle` and `kubectl support-bundle`)"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-kubernetes-tools.vscode-kubernetes"
+            ]
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils"
+    ]
+}

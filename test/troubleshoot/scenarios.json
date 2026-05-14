@@ -1,0 +1,22 @@
+{
+  "preflight_only": {
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "features": {
+      "troubleshoot": {
+        "version": "latest",
+        "installPreflight": true,
+        "installSupportBundle": false
+      }
+    }
+  },
+  "support_bundle_only": {
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "features": {
+      "troubleshoot": {
+        "version": "latest",
+        "installPreflight": false,
+        "installSupportBundle": true
+      }
+    }
+  }
+}
