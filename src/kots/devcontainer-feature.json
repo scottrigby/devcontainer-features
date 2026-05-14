@@ -1,27 +1,27 @@
 {
-    "name": "KOTS CLI",
-    "id": "kots",
-    "version": "1.0.0",
-    "description": "Installs the Replicated KOTS CLI (kubectl-kots plugin)",
-    "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/kots",
-    "options": {
-        "version": {
-            "type": "string",
-            "proposals": [
-                "latest"
-            ],
-            "default": "latest",
-            "description": "Select or enter a KOTS CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v1.115.0'."
-        }
-    },
-    "customizations": {
-        "vscode": {
-            "extensions": [
-                "ms-kubernetes-tools.vscode-kubernetes"
-            ]
-        }
-    },
-    "installsAfter": [
-        "ghcr.io/devcontainers/features/common-utils"
-    ]
+  "name": "KOTS CLI",
+  "id": "kots",
+  "version": "1.0.1",
+  "description": "Installs the Replicated KOTS CLI (kubectl-kots plugin)",
+  "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/kots",
+  "options": {
+    "version": {
+      "type": "string",
+      "proposals": [
+        "latest"
+      ],
+      "default": "latest",
+      "description": "Select or enter a KOTS CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v1.115.0'."
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-kubernetes-tools.vscode-kubernetes"
+      ]
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
 }

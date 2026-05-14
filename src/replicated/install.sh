@@ -23,8 +23,8 @@ check_packages() {
     fi
 }
 
-# Ensure curl and ca-certificates are available
-check_packages curl ca-certificates
+# Ensure curl, ca-certificates, and git are available
+check_packages curl ca-certificates git
 
 ARCH=$(uname -m)
 case "${ARCH}" in
@@ -34,13 +34,21 @@ case "${ARCH}" in
 esac
 
 if [ "${VERSION}" = "latest" ]; then
-    VERSION=$(curl -sSL "https://api.github.com/repos/replicatedhq/replicated/releases/latest" \
-        | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+    VERSION=$(git ls-remote --tags "https://github.com/replicatedhq/replicated" \
+        | grep -E 'refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$' \
+        | sed 's|.*/||' \
+        | sort -rV \
+        | head -n 1)
 fi
 
 # Normalize: strip v prefix for use in filename, keep for path
 VERSION_NUM="${VERSION#v}"
 VERSION_TAG="v${VERSION_NUM}"
+
+if [ "${VERSION_TAG}" = "v" ] || [ -z "${VERSION_NUM}" ]; then
+    echo "(!) Failed to determine latest Replicated CLI version."
+    exit 1
+fi
 
 echo "Installing Replicated CLI ${VERSION_TAG} (${ARCH})..."
 

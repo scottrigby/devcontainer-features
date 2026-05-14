@@ -1,27 +1,27 @@
 {
-    "name": "Replicated CLI",
-    "id": "replicated",
-    "version": "1.0.0",
-    "description": "Installs the Replicated vendor CLI",
-    "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/replicated",
-    "options": {
-        "version": {
-            "type": "string",
-            "proposals": [
-                "latest"
-            ],
-            "default": "latest",
-            "description": "Select or enter a Replicated CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v0.100.0'."
-        }
-    },
-    "customizations": {
-        "vscode": {
-            "extensions": [
-                "ms-kubernetes-tools.vscode-kubernetes"
-            ]
-        }
-    },
-    "installsAfter": [
-        "ghcr.io/devcontainers/features/common-utils"
-    ]
+  "name": "Replicated CLI",
+  "id": "replicated",
+  "version": "1.0.1",
+  "description": "Installs the Replicated vendor CLI",
+  "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/replicated",
+  "options": {
+    "version": {
+      "type": "string",
+      "proposals": [
+        "latest"
+      ],
+      "default": "latest",
+      "description": "Select or enter a Replicated CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v0.100.0'."
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-kubernetes-tools.vscode-kubernetes"
+      ]
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
 }

@@ -23,8 +23,8 @@ check_packages() {
     fi
 }
 
-# Ensure curl and ca-certificates are available
-check_packages curl ca-certificates
+# Ensure curl, ca-certificates, and git are available
+check_packages curl ca-certificates git
 
 ARCH=$(uname -m)
 case "${ARCH}" in
@@ -34,12 +34,20 @@ case "${ARCH}" in
 esac
 
 if [ "${VERSION}" = "latest" ]; then
-    VERSION=$(curl -sSL "https://api.github.com/repos/replicatedhq/kots/releases/latest" \
-        | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+    VERSION=$(git ls-remote --tags "https://github.com/replicatedhq/kots" \
+        | grep -E 'refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$' \
+        | sed 's|.*/||' \
+        | sort -rV \
+        | head -n 1)
 fi
 
 # Normalize: ensure v prefix
 VERSION="v${VERSION#v}"
+
+if [ "${VERSION}" = "v" ] || [ -z "${VERSION}" ]; then
+    echo "(!) Failed to determine latest KOTS CLI version."
+    exit 1
+fi
 
 echo "Installing KOTS CLI ${VERSION} (${ARCH})..."
 
