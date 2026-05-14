@@ -15,7 +15,7 @@ Installs the Replicated KOTS CLI (kubectl-kots plugin)
 
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
-| version | Select or enter a KOTS CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v1.115.0'. | string | latest |
+| version | Select or enter a KOTS CLI version to install. Use 'latest' for the most recent release, or specify a version from https://github.com/replicatedhq/kots/releases. | string | latest |
 
 ## Customizations
 

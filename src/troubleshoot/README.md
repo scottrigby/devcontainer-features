@@ -15,7 +15,7 @@ Installs the Replicated Troubleshoot plugins (preflight and support-bundle)
 
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
-| version | Select or enter a Troubleshoot version to install. Use 'latest' for the most recent release, or specify a version like 'v0.128.0'. | string | latest |
+| version | Select or enter a Troubleshoot version to install. Use 'latest' for the most recent release, or specify a version from https://github.com/replicatedhq/troubleshoot/releases. | string | latest |
 | installPreflight | Install the preflight plugin (available as `preflight` and `kubectl preflight`) | boolean | true |
 | installSupportBundle | Install the support-bundle plugin (available as `support-bundle` and `kubectl support-bundle`) | boolean | true |
 

@@ -15,7 +15,7 @@ Installs the Replicated vendor CLI
 
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
-| version | Select or enter a Replicated CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v0.100.0'. | string | latest |
+| version | Select or enter a Replicated CLI version to install. Use 'latest' for the most recent release, or specify a version from https://github.com/replicatedhq/replicated/releases. | string | latest |
 
 ## Customizations
 
