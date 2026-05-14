@@ -1,7 +1,7 @@
 {
   "name": "KOTS CLI",
   "id": "kots",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Installs the Replicated KOTS CLI (kubectl-kots plugin)",
   "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/kots",
   "options": {

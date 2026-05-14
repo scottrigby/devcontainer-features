@@ -1,7 +1,7 @@
 {
   "name": "Replicated Troubleshoot",
   "id": "troubleshoot",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Installs the Replicated Troubleshoot plugins (preflight and support-bundle)",
   "documentationURL": "https://github.com/replicatedhq/devcontainer-features/tree/main/src/troubleshoot",
   "options": {
