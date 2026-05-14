@@ -11,7 +11,7 @@
         "latest"
       ],
       "default": "latest",
-      "description": "Select or enter a Replicated CLI version to install. Use 'latest' for the most recent release, or specify a version like 'v0.100.0'."
+      "description": "Select or enter a Replicated CLI version to install. Use 'latest' for the most recent release, or specify a version from https://github.com/replicatedhq/replicated/releases."
     }
   },
   "customizations": {
